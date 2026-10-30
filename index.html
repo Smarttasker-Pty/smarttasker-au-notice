@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SmartTasker Australia</title>
+<meta name="description" content="SmartTasker Australia has paused operations. How to contact us about an account, a past task or your personal information.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --ink:#101828;
+  --muted:#5A6472;
+  --wash:#F7FFD4;
+  --card:#FFFFFF;
+  --rule:#E4E9DC;
+  --brand:#DDF770;
+  --link:#3F52C4;
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --ink:#ECEFE6; --muted:#9AA4A0; --wash:#10140C; --card:#181D14;
+    --rule:#2A3222; --brand:#C8E25F; --link:#9FB4FF;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --ink:#ECEFE6; --muted:#9AA4A0; --wash:#10140C; --card:#181D14;
+  --rule:#2A3222; --brand:#C8E25F; --link:#9FB4FF;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; min-height:100vh; background:var(--wash); color:var(--ink);
+  font-family:var(--sans); font-size:16px; line-height:1.6;
+  display:flex; align-items:center; justify-content:center;
+  padding:calc(32px + env(safe-area-inset-top,0px)) 16px calc(32px + env(safe-area-inset-bottom,0px));
+}
+main{
+  width:100%; max-width:560px; background:var(--card);
+  border:1px solid var(--rule); border-radius:18px;
+  padding:clamp(28px,6vw,52px);
+  box-shadow:0 1px 2px rgba(16,24,40,.04), 0 12px 40px rgba(16,24,40,.06);
+}
+.mark{
+  display:inline-flex; align-items:center; gap:9px;
+  font-weight:600; font-size:15px; letter-spacing:-.01em; margin-bottom:30px;
+}
+.mark .dot{
+  width:11px; height:11px; border-radius:50%;
+  background:var(--brand); border:1px solid rgba(16,24,40,.18); flex:0 0 auto;
+}
+h1{
+  font-family:var(--serif); font-weight:400;
+  font-size:clamp(30px,7vw,44px); line-height:1.1; letter-spacing:-.01em;
+  margin:0 0 20px; text-wrap:balance;
+}
+p{margin:0 0 17px; max-width:48ch}
+p:last-child{margin-bottom:0}
+.muted{color:var(--muted); font-size:15px}
+a{color:var(--link); text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--link); outline-offset:3px; border-radius:3px}
+hr{border:0; border-top:1px solid var(--rule); margin:30px 0}
+.label{
+  font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--muted); margin:0 0 9px;
+}
+footer{margin-top:34px; padding-top:22px; border-top:1px solid var(--rule)}
+footer p{font-size:14px; color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><span class="dot" aria-hidden="true"></span>SmartTasker Australia</div>
+
+  <h1>We&rsquo;ve paused operations in Australia</h1>
+
+  <p>The SmartTasker app and website are no longer available in Australia. Tasks can no longer be posted, and the app will not sign you in.</p>
+
+  <p>Thank you to everyone who posted a task, made an offer, or earned as a Tasker with us.</p>
+
+  <hr>
+
+  <p class="label">Questions about your account</p>
+  <p>If you have a question about a past task, a payment, or a payout that was still outstanding, please email <a href="mailto:support@smarttasker.au">support@smarttasker.au</a> and we&rsquo;ll help you sort it out.</p>
+
+  <p class="label" style="margin-top:28px">Your personal information</p>
+  <p>We still hold the records from your SmartTasker account. You have the right to ask what personal information we hold about you, to request a copy of it, or to ask us to delete it. Email the same address and we&rsquo;ll respond.</p>
+
+  <footer>
+    <p>SmartTasker is still operating in Indonesia at <a href="https://smarttasker.id">smarttasker.id</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
